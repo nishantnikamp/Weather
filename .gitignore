@@ -1,0 +1,64 @@
+# ====================
+# Spring Boot / Java
+# ====================
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle
+target/
+build/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.gradle/
+out/
+
+# Eclipse / IDE files
+*.iml
+*.ipr
+*.iws
+.idea/
+.project
+.classpath
+.settings/
+.metadata/          # Added metadata folder
+
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Swagger
+swagger-ui.html
+swagger-resources/
